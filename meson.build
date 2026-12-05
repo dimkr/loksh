@@ -1,4 +1,4 @@
-project('loksh', 'c', version: '7.9')
+project('loksh', 'c', version: '8.0')
 
 lolibc = subproject('lolibc')
 
